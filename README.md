@@ -1,0 +1,2 @@
+# xenoria
+Xenoria Bot Discord
